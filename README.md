@@ -391,8 +391,6 @@ Proyecto de la asignatura Procesos de Software, Carrera de Computación, Univers
 - Cristhian Valverde
 - Mateo Rojas
 
-La versión 1.0.0 contó también con David Toledo y Jorge Luzuriaga.
-
 ## Licencia
 
 Copyright © 2026 Universidad Nacional de Loja. Todos los derechos reservados. Consulte el archivo [LICENSE](LICENSE).
